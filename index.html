@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#087b3b">
+<title>BRL | Official Rulebook</title>
+<style>
+:root{--green:#087b3b;--green2:#10a957;--deep:#061b12;--gold:#ffd21a;--ink:#101713;--muted:#66736b;--paper:#f4f7f4;--line:#e1e9e2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:radial-gradient(circle at 80% 0%,#159b51 0,#087b3b 34%,#061b12 100%);color:#fff;padding:26px 20px 64px;border-bottom:5px solid var(--gold)}
+.top{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em}.mark{width:48px;height:48px;border:3px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:1000;font-size:19px;background:#064c2a}
+.tag{font-size:12px;color:#e6f7eb;border:1px solid #ffffff55;border-radius:99px;padding:6px 11px;letter-spacing:.12em}
+.hero{max-width:1100px;margin:55px auto 0}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:12px}.hero h1{font-size:clamp(38px,7vw,72px);line-height:.98;letter-spacing:-.05em;margin:12px 0}.hero p{max-width:650px;color:#e4f2e8;font-size:17px;margin:18px 0 0}
+main{max-width:1100px;margin:-28px auto 70px;padding:0 18px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start}
+nav,.content-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 34px #1027190a}
+nav{position:sticky;top:16px;padding:18px;max-height:calc(100vh - 32px);overflow:auto}
+nav strong{display:block;font-size:12px;color:var(--muted);letter-spacing:.14em;margin:0 0 10px}
+nav a{display:block;text-decoration:none;color:#314138;padding:9px 10px;border-radius:9px;font-size:14px;font-weight:650}
+nav a:hover{background:#eaf6ee;color:var(--green)}
+.content-card{padding:clamp(20px,4vw,38px)}
+.notice{background:#f0f8f2;border-left:4px solid var(--green);padding:14px 16px;border-radius:8px;color:#294334;margin-bottom:26px}
+section{scroll-margin-top:24px;padding:24px 0;border-bottom:1px solid var(--line)}section:first-of-type{padding-top:0}section:last-child{border:0;padding-bottom:0}
+h2{font-size:25px;line-height:1.2;margin:0 0 14px;letter-spacing:-.025em;color:#0b3821}
+h3{font-size:16px;margin:20px 0 6px;color:#172d20}
+p{margin:8px 0 12px}.rule{display:grid;grid-template-columns:42px 1fr;gap:12px;margin:13px 0}.num{width:34px;height:34px;border-radius:10px;background:#e8f5ec;color:var(--green);font-weight:900;display:grid;place-items:center;font-size:13px}
+.rule p{margin:2px 0}.muted{color:var(--muted)}ul{padding-left:22px;margin:8px 0}li{padding:3px 0}
+.pill{display:inline-block;background:#fff5c8;color:#725600;border-radius:99px;padding:3px 9px;font-size:12px;font-weight:800}
+footer{text-align:center;padding:30px 18px;color:#758078;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr;margin-top:-25px}nav{position:relative;top:auto;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:2px}nav strong{grid-column:1/-1}.hero{margin-top:40px}.tag{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand"><div class="mark">BRL</div><div>BRL <span style="color:var(--gold)">OFFICIAL</span><div style="font-size:10px;letter-spacing:.2em;color:#d4e9da">BRAZILIAN ROBLOX LEAGUE</div></div></div>
+    <div class="tag">EST. 2026 · OFFICIAL RULEBOOK</div>
+  </div>
+  <div class="hero">
+    <div class="eyebrow">COMPETITION · RESPECT · FAIR PLAY</div>
+    <h1>OFFICIAL<br>RULEBOOK</h1>
+    <p>Regulamento oficial da Brazilian Roblox League. Todos os clubes, jogadores, capitães e membros da staff devem conhecer e respeitar estas regras durante as competições e atividades oficiais da liga.</p>
+  </div>
+</header>
+<main>
+<nav aria-label="Índice do regulamento">
+<strong>ÍNDICE DO RULEBOOK</strong>
+<a href="#geral">01 · Regras gerais</a>
+<a href="#clubes">02 · Clubes e gestores</a>
+<a href="#jogadores">03 · Jogadores</a>
+<a href="#partidas">04 · Partidas</a>
+<a href="#fairplay">05 · Fair play</a>
+<a href="#staff">06 · Staff e arbitragem</a>
+<a href="#punicoes">07 · Punições</a>
+<a href="#protestos">08 · Protestos e recursos</a>
+<a href="#disposicoes">09 · Disposições finais</a>
+</nav>
+<article class="content-card">
+<div class="notice"><strong>Importante:</strong> este é o regulamento-base da BRL. Regras específicas de cada competição — formato, calendário, duração, quantidade de jogadores e critérios de desempate — serão publicadas pela organização antes do início da temporada.</div>
+
+<section id="geral"><h2>01. Regras gerais</h2>
+<div class="rule"><span class="num">01</span><p>A participação em qualquer competição oficial da BRL significa que o participante concorda em cumprir este regulamento.</p></div>
+<div class="rule"><span class="num">02</span><p>As regras aplicam-se aos servidores oficiais, partidas, canais de comunicação e demais atividades relacionadas à liga.</p></div>
+<div class="rule"><span class="num">03</span><p>Todos devem tratar jogadores, adversários, árbitros, staff e comunidade com respeito.</p></div>
+<div class="rule"><span class="num">04</span><p>Desconhecer uma regra não isenta o participante de responsabilidade por descumpri-la.</p></div>
+</section>
+
+<section id="clubes"><h2>02. Clubes e gestores</h2>
+<div class="rule"><span class="num">01</span><p>Cada clube deve manter um proprietário ou representante oficial responsável por sua comunicação com a BRL.</p></div>
+<div class="rule"><span class="num">02</span><p>Os gestores devem acompanhar os anúncios, prazos, inscrições, calendário e solicitações da organização.</p></div>
+<div class="rule"><span class="num">03</span><p>As escalações e listas de jogadores devem ser enviadas pelos meios oficiais e dentro dos prazos definidos.</p></div>
+<div class="rule"><span class="num">04</span><p>É responsabilidade do clube garantir que seus jogadores conheçam as regras e estejam aptos a participar.</p></div>
+<div class="rule"><span class="num">05</span><p>Abandonar uma competição sem comunicar a organização poderá resultar em advertência ou outras medidas disciplinares.</p></div>
+</section>
+
+<section id="jogadores"><h2>03. Jogadores</h2>
+<div class="rule"><span class="num">01</span><p>O jogador deve atuar apenas pelo clube ao qual está devidamente registrado na competição.</p></div>
+<div class="rule"><span class="num">02</span><p>É proibido utilizar outra conta, identidade falsa ou qualquer recurso para contornar suspensões ou regras de inscrição.</p></div>
+<div class="rule"><span class="num">03</span><p>Jogadores devem respeitar as orientações dos árbitros e da organização durante as partidas.</p></div>
+<div class="rule"><span class="num">04</span><p>É proibido compartilhar informações falsas, falsificar provas ou interferir intencionalmente em investigações da liga.</p></div>
+</section>
+
+<section id="partidas"><h2>04. Partidas oficiais</h2>
+<div class="rule"><span class="num">01</span><p>As partidas devem ocorrer no horário, servidor e condições definidos pela organização ou acordados pelos responsáveis.</p></div>
+<div class="rule"><span class="num">02</span><p>Os clubes devem comparecer com jogadores suficientes para cumprir o formato anunciado para aquela competição.</p></div>
+<div class="rule"><span class="num">03</span><p>Atrasos, ausências, desconexões e pedidos de remarcação devem ser comunicados imediatamente pelos canais oficiais.</p></div>
+<div class="rule"><span class="num">04</span><p>É proibido utilizar exploits, scripts, macros não autorizadas, bugs ou qualquer vantagem injusta.</p></div>
+<div class="rule"><span class="num">05</span><p>É proibido manipular resultados, combinar derrotas, combinar estatísticas ou realizar qualquer forma de manipulação de partidas.</p></div>
+<div class="rule"><span class="num">06</span><p>O resultado deve ser registrado pelos responsáveis e confirmado conforme o procedimento da competição.</p></div>
+</section>
+
+<section id="fairplay"><h2>05. Fair Play e conduta</h2>
+<div class="rule"><span class="num">01</span><p>Racismo, xenofobia, discriminação, discurso de ódio, assédio, ameaças e perseguição são proibidos.</p></div>
+<div class="rule"><span class="num">02</span><p>Trolling, provocações excessivas, spam, flood e atitudes destinadas a atrapalhar a comunidade ou uma partida poderão ser punidos.</p></div>
+<div class="rule"><span class="num">03</span><p>Discussões devem permanecer respeitosas. Discordar de uma decisão não autoriza insultar ou ameaçar ninguém.</p></div>
+<div class="rule"><span class="num">04</span><p>É proibido divulgar dados pessoais, ameaçar expor informações privadas ou incentivar ataques contra participantes.</p></div>
+<div class="rule"><span class="num">05</span><p>O espírito esportivo deve ser mantido dentro e fora do campo, inclusive em mensagens relacionadas à BRL.</p></div>
+</section>
+
+<section id="staff"><h2>06. Staff e arbitragem</h2>
+<div class="rule"><span class="num">01</span><p>A staff deve agir com imparcialidade, profissionalismo e respeito a todos os participantes.</p></div>
+<div class="rule"><span class="num">02</span><p>Árbitros são responsáveis por conduzir as partidas e aplicar as regras durante o jogo.</p></div>
+<div class="rule"><span class="num">03</span><p>Nenhum membro da staff pode utilizar permissões, cargos ou informações internas para benefício próprio ou de um clube.</p></div>
+<div class="rule"><span class="num">04</span><p>Abuso de autoridade, favorecimento, vazamento de informações confidenciais ou interferência indevida será investigado pela direção.</p></div>
+<div class="rule"><span class="num">05</span><p>Questionamentos sobre decisões devem ser encaminhados pelo procedimento oficial de protesto, sem interromper ou tumultuar a partida.</p></div>
+</section>
+
+<section id="punicoes"><h2>07. Punições e suspensões</h2>
+<p>A BRL avaliará a gravidade, a intenção, a reincidência e as provas disponíveis antes de definir uma medida disciplinar.</p>
+<ul>
+<li><strong>Advertência:</strong> para infrações leves ou primeira ocorrência, quando apropriado.</li>
+<li><strong>Suspensão:</strong> afastamento temporário de partidas ou atividades oficiais.</li>
+<li><strong>Perda de pontos ou resultado:</strong> quando houver irregularidade que afete a competição.</li>
+<li><strong>Desclassificação:</strong> retirada de um jogador ou clube da competição em casos graves.</li>
+<li><strong>Remoção da comunidade:</strong> em situações graves ou reincidência, conforme avaliação da direção.</li>
+</ul>
+<p class="muted">As medidas não são necessariamente aplicadas nesta ordem. A direção poderá definir a sanção proporcional ao caso e registrar a decisão.</p>
+</section>
+
+<section id="protestos"><h2>08. Protestos e recursos</h2>
+<div class="rule"><span class="num">01</span><p>Protestos devem ser enviados pelo canal de tickets ou pelo meio oficial indicado pela BRL.</p></div>
+<div class="rule"><span class="num">02</span><p>O pedido deve explicar claramente o ocorrido e incluir, sempre que possível, prints, vídeos, horário e nomes dos envolvidos.</p></div>
+<div class="rule"><span class="num">03</span><p>Acusações sem provas poderão ser arquivadas. É proibido editar ou fabricar evidências.</p></div>
+<div class="rule"><span class="num">04</span><p>A organização analisará o caso e comunicará a decisão aos envolvidos. A decisão final caberá à direção responsável.</p></div>
+</section>
+
+<section id="disposicoes"><h2>09. Disposições finais</h2>
+<div class="rule"><span class="num">01</span><p>A BRL poderá atualizar este regulamento quando necessário para proteger a integridade e o funcionamento da liga.</p></div>
+<div class="rule"><span class="num">02</span><p>Alterações importantes serão comunicadas nos canais oficiais. Os participantes devem acompanhar os anúncios.</p></div>
+<div class="rule"><span class="num">03</span><p>Casos não previstos serão analisados pela direção, considerando a justiça, a consistência e o espírito esportivo.</p></div>
+<div class="rule"><span class="num">04</span><p>Este documento é o regulamento-base da Brazilian Roblox League — <strong>BRL</strong>.</p></div>
+<p style="margin-top:22px"><span class="pill">BRL · EST. 2026</span></p>
+</section>
+</article>
+</main>
+<footer>© 2026 Brazilian Roblox League · Official Rulebook<br>Competition • Respect • Fair Play</footer>
+</body>
+</html>
